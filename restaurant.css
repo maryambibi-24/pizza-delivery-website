@@ -1,0 +1,39 @@
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.menu-img{
+    transition:0.3s;
+}
+
+.menu-img:hover{
+    transform:scale(1.02);
+}
+
+.btn-warning{
+    transition:0.3s;
+}
+
+.btn-warning:hover{
+    transform:scale(1.05);
+}
+
+.nav-link{
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:orange !important;
+}
+#home{
+    transition: 0.5s;
+}
+#home:hover{
+    transform: scale(1.05);
+}
